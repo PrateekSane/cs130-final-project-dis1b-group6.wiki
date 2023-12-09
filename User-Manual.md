@@ -15,9 +15,12 @@ Make sure to not attempt to sell shares you do not own (short selling). Do not t
 Check out your trade history to learn more about your good and bad trades, and look for areas of improvement in your strategy. 
 
 Details on how to run the application are below:
+
 Frontend:
 https://github.com/PrateekSane/cs130-final-project-dis1b-group6/blob/main/frontend/README.md
+
 Backend:
 https://github.com/PrateekSane/cs130-final-project-dis1b-group6/tree/main/server/README.md
+
 CI/CD triggering build (last paragraph):
 https://github.com/PrateekSane/cs130-final-project-dis1b-group6/blob/main/README.md
